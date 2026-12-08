@@ -393,12 +393,12 @@
 .pf-site[data-hero="statement"] .pf-portrait { max-width: 13rem; justify-self: end; }
 
 /* Apresentação: faixa curta */
-.pf-site[data-hero="strip"] .pf-hero { min-height: 0; grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding-block: calc(var(--section-space) * .55); }
+.pf-site[data-hero="strip"] .pf-hero { min-height: 0; grid-template-columns: minmax(0, 1fr) auto; align-items: start; padding-block: calc(var(--section-space) * .55); }
 .pf-site[data-hero="strip"] .pf-hero h1 { max-width: none; margin-block: 0 .5rem; font-size: clamp(calc(1.9rem * var(--title-scale, 1)), calc(3.6vw * var(--title-scale, 1)), calc(3rem * var(--title-scale, 1))); }
 .pf-site[data-hero="strip"] .pf-headline { max-width: 60ch; font-size: 1.1rem; }
 .pf-site[data-hero="strip"] .pf-bio { max-width: 70ch; }
 .pf-site[data-hero="strip"] .pf-hero-actions { margin-top: 1.25rem; }
-.pf-site[data-hero="strip"] .pf-portrait { max-width: 7.5rem; }
+.pf-site[data-hero="strip"] .pf-portrait { width: clamp(10rem, 18vw, 14rem); max-width: none; justify-self: end; }
 
 /* Fundo: bloco de cor */
 .pf-site[data-backdrop="band"] .pf-hero { border-bottom: 0; color: var(--accent-ink); }
