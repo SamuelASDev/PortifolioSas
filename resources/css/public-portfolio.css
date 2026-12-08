@@ -387,10 +387,10 @@
 .pf-site[data-font="mono"] :is(h1, h2, h3) { font-weight: 600; letter-spacing: -.02em; }
 
 /* Apresentação: frase em destaque */
-.pf-site[data-hero="statement"] .pf-hero { align-items: end; }
+.pf-site[data-hero="statement"] .pf-hero { align-items: start; }
 .pf-site[data-hero="statement"] .pf-hero:has(.pf-headline) h1 { max-width: none; margin-block: 0 1.25rem; font-size: calc(1.15rem * var(--title-scale, 1)); font-weight: 600; letter-spacing: 0; line-height: 1.3; color: var(--accent); }
 .pf-site[data-hero="statement"] .pf-hero .pf-headline { max-width: 20ch; font-size: clamp(calc(2rem * var(--title-scale, 1)), calc(4.6vw * var(--title-scale, 1)), calc(3.9rem * var(--title-scale, 1))); font-weight: 600; line-height: 1.08; letter-spacing: -.025em; color: var(--title, var(--ink)); text-wrap: balance; }
-.pf-site[data-hero="statement"] .pf-portrait { max-width: 13rem; justify-self: end; }
+.pf-site[data-hero="statement"] .pf-portrait { width: clamp(11rem, 20vw, 16rem); max-width: none; justify-self: end; }
 
 /* Apresentação: faixa curta */
 .pf-site[data-hero="strip"] .pf-hero { min-height: 0; grid-template-columns: minmax(0, 1fr) auto; align-items: start; padding-block: calc(var(--section-space) * .55); }
