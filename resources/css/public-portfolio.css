@@ -403,14 +403,13 @@
 /* Fundo: bloco de cor */
 .pf-site[data-backdrop="band"] .pf-hero { border-bottom: 0; color: var(--accent-ink); }
 .pf-site[data-backdrop="band"] .pf-hero::before { inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background: var(--accent); }
-.pf-site[data-backdrop="band"] .pf-hero :is(h1, .pf-headline, .pf-bio, a) { color: var(--accent-ink); }
+.pf-site[data-backdrop="band"] .pf-hero :is(h1, .pf-headline, .pf-bio, a, .pf-link) { color: var(--accent-ink); }
 .pf-site[data-backdrop="band"] .pf-hero .pf-bio { opacity: .88; }
 .pf-site[data-backdrop="band"] .pf-hero .pf-link { text-decoration-color: currentColor; }
 .pf-site[data-backdrop="band"] .pf-hero .pf-button:not(.pf-button-secondary) { background: var(--accent-ink); color: var(--accent); border-color: var(--accent-ink); }
 .pf-site[data-backdrop="band"] .pf-hero :focus-visible { outline-color: var(--accent-ink); }
 @media (min-width: 641px) {
-    .pf-site[data-backdrop="band"] .pf-hero { margin-bottom: 3rem; }
-    .pf-site[data-backdrop="band"] .pf-portrait { align-self: end; margin-bottom: -5rem; }
+    .pf-site[data-backdrop="band"] .pf-portrait { align-self: center; }
 }
 
 /* Fundo: papel */
