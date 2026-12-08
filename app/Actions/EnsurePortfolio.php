@@ -27,7 +27,7 @@ class EnsurePortfolio
             } while (Portfolio::where('slug', $slug)->exists());
 
             return $owner->portfolio()->create([
-                'slug' => $slug, 'theme' => 'dark', 'primary_color' => '#6366f1',
+                'slug' => $slug, 'theme' => 'dark', 'primary_color' => '#f0a43a',
                 'professional_name' => $owner->name, 'is_published' => false, 'show_featured_carousel' => false,
             ]);
         });

@@ -1,7 +1,7 @@
 @props(['portfolio', 'projects', 'preview' => false])
 <section id="destaques" data-featured-carousel class="pf-carousel" aria-labelledby="featured-heading" aria-roledescription="carrossel" tabindex="0">
     <div class="pf-section-heading">
-        <div><p class="pf-eyebrow">Projetos em destaque</p><h2 id="featured-heading">Uma seleção do meu trabalho</h2></div>
+        <h2 id="featured-heading">Destaques</h2>
     </div>
     <div class="pf-carousel-frame">
         <div id="featured-track" data-carousel-track class="pf-carousel-track">

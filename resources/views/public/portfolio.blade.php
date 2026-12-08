@@ -1,7 +1,6 @@
 <x-public-layout :portfolio="$portfolio" :preview="$preview ?? false">
     <section class="pf-hero" aria-labelledby="presentation-title">
         <div class="pf-hero-copy">
-            <p class="pf-eyebrow">Portfólio profissional</p>
             <h1 id="presentation-title">{{ $portfolio->professional_name }}</h1>
             @if ($portfolio->headline)
                 <p class="pf-headline">{{ $portfolio->headline }}</p>
@@ -28,7 +27,7 @@
     @endif
     <section id="projetos" class="pf-projects" aria-labelledby="projects-title">
         <div class="pf-section-heading">
-            <div><p class="pf-eyebrow">Trabalhos e experiências</p><h2 id="projects-title">Meus projetos</h2></div>
+            <h2 id="projects-title">Projetos</h2>
             <p class="pf-muted">{{ $projects->total() }} {{ $projects->total() === 1 ? 'projeto' : 'projetos' }}</p>
         </div>
         @if ($projectCount > 0)

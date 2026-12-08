@@ -31,7 +31,7 @@ class PortfolioTest extends TestCase
         $this->assertNotNull($user->portfolio);
         $this->assertStringStartsWith('maria-silva-', $user->portfolio->slug);
         $this->assertSame('dark', $user->portfolio->theme);
-        $this->assertSame('#6366f1', $user->portfolio->primary_color);
+        $this->assertSame('#f0a43a', $user->portfolio->primary_color);
     }
 
     public function test_registration_is_rolled_back_if_portfolio_creation_fails(): void

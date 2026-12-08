@@ -13,8 +13,7 @@
 <x-public-layout :portfolio="$portfolio" :preview="$preview ?? false" current="contact" :metadata="['title' => 'Contato · '.$portfolio->professional_name, 'url' => ($preview ?? false) ? $base['url'] : route('portfolio.contact', $portfolio->slug)] + $base">
     <section class="pf-page pf-contact" aria-labelledby="contact-title">
         <header class="pf-page-heading">
-            <p class="pf-eyebrow">Contato</p>
-            <h1 id="contact-title">Vamos conversar</h1>
+            <h1 id="contact-title">Contato</h1>
             <p class="pf-bio pf-muted">{{ $portfolio->contact_intro ?: 'Escolha o canal que preferir para falar com '.$portfolio->professional_name.'.' }}</p>
             @if ($portfolio->location)<p class="pf-muted pf-location"><x-public-icon name="pin" /> {{ $portfolio->location }}</p>@endif
         </header>

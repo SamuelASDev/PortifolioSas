@@ -58,6 +58,7 @@ export function applySettings(doc, input, schema) {
     };
     Object.entries(styles).forEach(([key, value]) => doc.body.style.setProperty(`--${key}`, value));
     doc.body.dataset.theme = settings.theme;
+    doc.body.dataset.font = settings.appearance.font;
     Object.keys(schema.options ?? {}).forEach((key) => { doc.body.dataset[key] = settings.appearance[key]; });
     doc.documentElement.style.fontSize = `${settings.appearance.base_size}px`;
     doc.querySelector('meta[name="theme-color"]')?.setAttribute('content', accent);

@@ -8,7 +8,6 @@
     <article class="pf-page pf-about" aria-labelledby="about-title">
         <header class="pf-page-heading pf-about-heading">
             <div>
-                <p class="pf-eyebrow">Sobre</p>
                 <h1 id="about-title">{{ $portfolio->professional_name }}</h1>
                 @if ($portfolio->headline)<p class="pf-headline">{{ $portfolio->headline }}</p>@endif
                 @if ($portfolio->location)<p class="pf-muted pf-location"><x-public-icon name="pin" /> {{ $portfolio->location }}</p>@endif

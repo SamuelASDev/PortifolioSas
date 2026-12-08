@@ -40,7 +40,7 @@
     <link rel="canonical" href="{{ $metadata['url'] }}">
     @vite('resources/css/public-portfolio.css')
 </head>
-<body @foreach (config('portfolio-appearance.options') as $key => $option) data-{{ $key }}="{{ $design[$key] }}" @endforeach class="pf-site" data-theme="{{ $portfolio->theme === 'light' ? 'light' : 'dark' }}" style="{{ $appearance->styles($portfolio) }}">
+<body data-font="{{ $design['font'] }}" @foreach (config('portfolio-appearance.options') as $key => $option) data-{{ $key }}="{{ $design[$key] }}" @endforeach class="pf-site" data-theme="{{ $portfolio->theme === 'light' ? 'light' : 'dark' }}" style="{{ $appearance->styles($portfolio) }}">
     <a class="pf-skip" href="#conteudo">Pular para o conteúdo</a>
     <header class="pf-header">
         <div class="pf-container pf-header-inner">

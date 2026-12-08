@@ -143,12 +143,12 @@ class PortfolioAppearanceTest extends TestCase
             }
         }
         $this->patchJson(route('admin.portfolio.appearance.update'), $this->settings())->assertOk();
-        $this->assertSame('list', $portfolio->fresh()->appearance['grid']);
+        $this->assertSame('showcase', $portfolio->fresh()->appearance['grid']);
         foreach (array_keys(config('portfolio-appearance.options')) as $key) {
             $invalid = $this->settings();
             $invalid['appearance'][$key] = 'invalid-value';
             $this->patchJson(route('admin.portfolio.appearance.update'), $invalid)->assertUnprocessable();
-            $this->assertSame('list', $portfolio->fresh()->appearance['grid']);
+            $this->assertSame('showcase', $portfolio->fresh()->appearance['grid']);
         }
     }
 
